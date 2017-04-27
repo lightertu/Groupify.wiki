@@ -21,6 +21,7 @@ All the codes about algorithm is in the direction:
 ```
 The algorithm is written in the file "greedy_algorithm.js"; and we can run "test_greedy_Algorithm.js" to test it.
 
+
 ## Reliability and Goodness
 Here, we would to show the reliability and goodness of our algorithm by giving you our test result. One thing we need to define first is the success rate. What is success rate? For each group, if the group has at least one common meeting time, we call the group "a success one".
 
