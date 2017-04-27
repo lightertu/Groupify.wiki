@@ -63,3 +63,42 @@ use: make it easier for the user to find the specified group
 
 # 2. Server Architecture
 
+# 3. API Endpoints
+
+## Grab all Groups
+
+```
+http://localhost:3000/api/groups
+```
+
+## Fetch Survey/Group by ID
+
+```
+http://localhost:3000/api/groups/{form id}
+```
+
+## Update User on Dnd interface
+
+```
+http://localhost:3000/api/studentUpdate/{form id}
+```
+pass:
+``
+idx: 'current student idx'
+gruopNumber: 'new group number:
+``
+ 
+### Example:
+```
+axios.post('/api/studentUpdate/YPYj0yQMFBpilutfIk6NXWVcc', {
+            idx: 2,
+            groupNumber: 6
+          })
+          .then(function (response) {
+            console.log(response);
+          })
+          .catch(function (error) {
+            console.log(error);
+          });
+```
+This will take student at index 2 and place them in group 6 at the last index position
