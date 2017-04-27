@@ -2,9 +2,8 @@ The algorithm of TeamDivider is based on time. We think the meeting time is the 
 
 In addition, our algorithm is greedy. That means that we don't compare all the grouping schemas to get the optimal one; but always group the people who have the least meeting time with others at each time. This makes sure that we can group the people with many meeting time at last, and that the people with less meeting time can be grouped at first.
 
-Here, we would to show the reliability and goodness of our algorithm by giving you the test result.
-
-
+Here, we would to show the reliability and goodness of our algorithm by giving you the test result. One thing we need to define first is the success rate. What is success rate? For each group, if the group has at least one common meeting time, we call the group "a success one". So the $$success rate = $$
+The following three graphs indicates how the success rate 
 <img width="795" alt="success rate when freeTime = 25%" src="https://cloud.githubusercontent.com/assets/13021095/25496621/6e54433c-2b36-11e7-9c00-316b5ec40659.png">
 
 <img width="776" alt="success rate when freeTime = 40%" src="https://cloud.githubusercontent.com/assets/13021095/25496652/8ece1cf0-2b36-11e7-91b8-1834463de6ac.png">
