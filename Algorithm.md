@@ -1,5 +1,5 @@
 ## Based on Time
-The algorithm of TeamDivider is based on time. We think the meeting time is the most important factor for a team. If a group team have no common meeting time, how can they share their thoughts? Skype and Slack may be alternative ways, but they are not perfect. Therefore, The principle of our algorithm is to make sure every group have at least one available meeting time.
+The algorithm of TeamDivider is based on time. We think the meeting time is the most important factor for a team. If a group team has no common meeting time, how can they share their thoughts? Skype and Slack may be alternative ways, but they are not perfect. Therefore, The principle of our algorithm is to make sure every group has at least one available meeting time.
 
 ## Greedy
 Our algorithm is greedy. That means that we don't compare all the grouping schemas to get the optimal one; but always group the people who have the least meeting time with others at each time.This makes sure three things:
