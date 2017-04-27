@@ -47,7 +47,8 @@ All the codes about algorithm is in the direction:
 │   │   └── randomAlgorithm.js        -> algorithm to randomly group people (we don't use it for now)
 ```
 The algorithm is written in the file "greedy_algorithm.js".
-And we can run "test_greedy_Algorithm.js" to test it.
+
+We can run "test_greedy_Algorithm.js" to test it.
 
 In the "test_greedy_Algorithm.js", we have two function:
 
