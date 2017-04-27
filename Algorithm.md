@@ -32,6 +32,10 @@ One is when the freeTime rate is increasing, the success will be increasing.
 <img width="808" alt="sr_vs" src="https://cloud.githubusercontent.com/assets/13021095/25497875/cc9ff162-2b3a-11e7-8d3e-8a33423f7d18.png">
 
 ## Files and Testing
+If you want to see my codes, please type the following URL in the top bar of your browser.
+```
+https://github.com/lightertu/TeamDivider/tree/algorithm
+```
 All the codes about algorithm is in the direction: 
 ```
 .
