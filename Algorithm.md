@@ -13,7 +13,7 @@ Here, we would to show the reliability and goodness of our algorithm by giving y
 
 The another thing we want to say is FreeTime rate. FreeTime rate is easy to understand. We have five days on Weekdays. If we are free on three of them, then the FreeTime rate is 3/5. 
 
-### Graphs
+### Data and Graphs
 We have three graphs following. They indicates how the success rates look if we run one thousand time (for each time, we generate 50 people with random free time). The difference of these graphs are the freeTime rate. In the first graph, the freeTime rate is 33%. In the second one, it is 40%. In the last one, we are comparing these two cases.
 
 <img width="700" alt="success rate when freeTime = 33%" src="https://cloud.githubusercontent.com/assets/13021095/25500954/cb18504a-2b45-11e7-8c89-d212bbb44410.png">
@@ -32,7 +32,8 @@ Now, we get that the freeTime rate is an important factor for our performance. W
 
 <img width="700" alt="sr_vs" src="https://cloud.githubusercontent.com/assets/13021095/25497875/cc9ff162-2b3a-11e7-8d3e-8a33423f7d18.png">
 
-From the above graph, it can be easily found that our greedy algorithm works very well when the freeTime rate is larger than 35%. When the freeTime rate is lower than 35%, we think the reason that
+### Summary
+From the above graph, it can be easily found that our greedy algorithm works very well when the freeTime rate is larger than 35%. But why the success rate is low when the freeTime one is lower than 35%. We think the reason is that when people have less free time, then the choices of grouping them with meeting time will be less. That is to say, the low FreeTime rate will make some people unavailable to meet with others. Therefore, even though we take the optimal algorithm by comparing all the possible schema, we cannot get high success rate. We can never find a way to group a person who has no matched time with others.
 
 ## Files and Testing
 If you want to see my codes, please type the following URL in the top bar of your browser.
