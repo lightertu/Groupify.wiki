@@ -11,4 +11,13 @@ coded. To send from your email go to ``./server/GroupController.js and replace '
 2. restart server to update.
 3. Go to ``localhost:3000/welcome```
 3. Click on 'Generate'
-4. 
+4. A preview of a survey will appear
+5. Scroll to the bottom to make edits
+6. If no json file of users has been upload click the upload button.
+7. An already made file can be found at the top of the directory 'students.json'. You can replace some of the data in the file with your own if you want to sent the email to your own address
+8. After this has uploaded you can to choose it from a drop down by its ID
+9. In order to create custom questions hover over the green plus. 
+10. A popup will appear which will allow you to input a custom question
+11. Click the generate button to generate the survey link and email the list of students that you uploaded.
+12. you can copy and past the link and see that a custom survey has been generated. 
+13. If you go to **localhost:3000/api/groups** and **localhost:3000/api/groups** you can see the results of what you just did. 
