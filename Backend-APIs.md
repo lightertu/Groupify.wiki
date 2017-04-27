@@ -114,7 +114,22 @@ This will take student at index 2 and place them in group 6 at the last index po
 ```
 http://localhost:3000/api/groups
 ```
-
+### Example:
+```
+axios.post('/api/groups', {
+             form: id,
+             questions: data['questions'],
+             students: data['students'],
+             color: colors[Math.floor(Math.random()*colors.length)],
+             title: "TEST"
+          })
+          .then(function (response) {
+            console.log(response);
+          })
+          .catch(function (error) {
+            console.log(error);
+          });
+```
 ## Update Class
 
 **post**
