@@ -39,4 +39,5 @@ Goal: Fix bugs. Integrate algorithm into backend. Connect front end with API end
 3) Created ability to upload list of users - Joseph Livni
 4) Made final connections between the backend and the front end - Joseph Livni, Rui Tu
 5) Added ability for database to store front end user card position state - Joseph Livni
+6) Created Progress log - Joseph Livni, Rui Tu, Kai Huang
 
