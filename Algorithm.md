@@ -8,8 +8,11 @@ In addition, our algorithm is greedy. That means that we don't compare all the g
 All the codes about algorithm is in the direction: 
 ```
 project
-│   README.md
-│   file001.txt 
+|
+└───server
+│   │   greedy_algorithm.js
+│   │   RandomUserGenerator.js
+|   |   test_greedy_Algorithm.js
 ```
 
 ## Reliability and Goodness
