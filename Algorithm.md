@@ -15,15 +15,17 @@ The another thing we want to say is FreeTime rate. FreeTime rate is easy to unde
 
 We have three graphs following. They indicates how the success rates look if we run one thousand time (for each time, we generate 50 people with random free time). The difference of these graphs are the freeTime rate. In the first graph, the freeTime rate is 33%. In the second one, it is 40%. In the last one, we are comparing these two cases.
 
-<img width="779" alt="success rate when freeTime = 40%" src="https://cloud.githubusercontent.com/assets/13021095/25500954/cb18504a-2b45-11e7-8c89-d212bbb44410.png">
+<img width="779" alt="success rate when freeTime = 33%" src="https://cloud.githubusercontent.com/assets/13021095/25500954/cb18504a-2b45-11e7-8c89-d212bbb44410.png">
 
-When the freeTime rate is 25%, the mean
+When the freeTime rate is 33%, the mean of the success rate is 65%. The minimum is about 20% and the maximum is 100%.
 
 <img width="776" alt="success rate when freeTime = 40%" src="https://cloud.githubusercontent.com/assets/13021095/25496652/8ece1cf0-2b36-11e7-91b8-1834463de6ac.png">
 
+When the freeTime rate is 40%, the mean of success rate is 80%. The minimum is 50%. You can see that our algorithm performs better when the freeTime rate goes up. 
+
 <img width="819" alt="33% vs 40%" src="https://cloud.githubusercontent.com/assets/13021095/25496907/93d341e8-2b37-11e7-9d8f-90bcd34c3aa7.png">
 
-From these, we can find that when the freeTime rate is low, the mean of the success rate is 
+Here, we directly compare the performances between 33% freeTime rate and 40% freeTime rate. Going up only 7% in freeTime increases the performance of our algorithm rapidly.
 
 
 ## Conclusion
