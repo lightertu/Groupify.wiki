@@ -7,7 +7,7 @@ In addition, our algorithm is greedy. That means that we don't compare all the g
 ## Reliability and Goodness
 Here, we would to show the reliability and goodness of our algorithm by giving you our test result. One thing we need to define first is the success rate. What is success rate? For each group, if the group has at least one common meeting time, we call the group "a success one".
 
-<img width="583" alt="screen shot 2017-04-27 at 11 05 35" src="https://cloud.githubusercontent.com/assets/13021095/25497455/7f3b7b4a-2b39-11e7-87f1-1a12bcc9e318.png">
+<img width="300" alt="screen shot 2017-04-27 at 11 05 35" src="https://cloud.githubusercontent.com/assets/13021095/25497455/7f3b7b4a-2b39-11e7-87f1-1a12bcc9e318.png">
 
 
 The another thing we want to say is FreeTime rate. FreeTime rate is easy to understand. We have five days on Weekdays. If we are free on three of them, then the FreeTime rate is 3/5.
