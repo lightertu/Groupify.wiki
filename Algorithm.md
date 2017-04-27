@@ -7,12 +7,17 @@ In addition, our algorithm is greedy. That means that we don't compare all the g
 ## Files and Testing
 All the codes about algorithm is in the direction: 
 ```
-project
+.
 |
 └───server
-│   │   greedy_algorithm.js
-│   │   RandomUserGenerator.js
-|   |   test_greedy_Algorithm.js
+│   ├── algorithms
+│   │   ├── RandomUserGenerator.js
+│   │   ├── greedy_algorithm.js
+│   │   ├── randomAlgorithm.js
+│   │   ├── test_greedy_Algorithm.js
+|   |   ├── testResult.txt
+│   │   ├── testResult2.txt
+│   │   └── testResult3.txt
 ```
 
 ## Reliability and Goodness
