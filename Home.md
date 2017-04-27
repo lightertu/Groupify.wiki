@@ -7,4 +7,4 @@ Deployment instruction can be found in README.
 ### Details
 * [MVP Features](https://github.com/lightertu/TeamDivider/wiki/MVP-Features)
 * [Back End APIs](https://github.com/lightertu/TeamDivider/wiki/Backend-APIs)
-* [Alogrithm](https://github.com/lightertu/TeamDivider/wiki/Alogrithm)
+* [Alogrithm](https://github.com/lightertu/TeamDivider/wiki/Algorithm)
