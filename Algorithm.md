@@ -51,7 +51,7 @@ And we can run "test_greedy_Algorithm.js" to test it.
 
 In the "test_greedy_Algorithm.js", we have two function:
 
-The first function is used to generate users and to group them, print the "success rate".
+The first function is used to generate users and to group them, print the "success rate". 
 ```
 Test_For_Only_One_Time(NumOfPeople, SizeOfGroups, TimeSlots, FreeTimeRate)
 ```
@@ -68,6 +68,12 @@ NumOfPeople    -> for each time, how many number of people you want to test with
 SizeOfGroups   -> for each time and each group, how big you want the group to be?
 TimeSlots      -> How do you define the time. 
 FreeTimeRate   -> We have five days on Weekdays. If we are free on three of them, then the FreeTime rate is 3/5.
+```
+You can change them if you want.
+
+To run the test, code:
+```
+node test_greedy_Algorithm.js
 ```
 
 ## Conclusion
