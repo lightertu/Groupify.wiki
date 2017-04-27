@@ -67,25 +67,30 @@ use: make it easier for the user to find the specified group
 
 ## Grab all Groups
 
+**get**
 ```
 http://localhost:3000/api/groups
 ```
 
 ## Fetch Survey/Group by ID
 
+**get**
 ```
 http://localhost:3000/api/groups/{form id}
 ```
 
 ## Update User on Dnd interface
 
+**post**
 ```
 http://localhost:3000/api/studentUpdate/{form id}
 ```
 pass:
 ``
-idx: 'current student idx'
+{
+idx: 'current student idx',
 gruopNumber: 'new group number:
+}
 ``
  
 ### Example:
@@ -102,3 +107,17 @@ axios.post('/api/studentUpdate/YPYj0yQMFBpilutfIk6NXWVcc', {
           });
 ```
 This will take student at index 2 and place them in group 6 at the last index position
+
+## Create Class
+
+**post**
+```
+http://localhost:3000/api/groups
+```
+
+## Update Class
+
+**post**
+```
+http://localhost:3000/api/groups/{form id}
+```
