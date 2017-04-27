@@ -1,55 +1,3 @@
-### How to Deploy
-After you have installed Node.js and MongoDB make sure the `node`, `mongod`, `yarn`, and `npm` are in your `$PATH` environment variable. Then do the following steps.
-
-```bash
-# this will clone the 'submission' branch
-git clone https://github.com/lightertu/TeamDivider/tree/submission <path>
-
-# installing all the project dependencies
-cd <path>/TeamDivider
-npm install
-
-# make sure mongodb is running
-sudo mongod
-
-# to serve the web page
-yarn serve
-
-# it will be availible at "localhost:3000/activity/cis422"
-```
-
-## Technologies Deployed
-* Scaffolding Tool:
-	- [React Redux Starter Kit](https://github.com/davezuko/react-redux-starter-kit)
-* Front-End:
-	- Control
-		- [Reactjs](https://facebook.github.io/react/)
-		- [Redux](http://redux.js.org/)
-		- [Immutablejs](https://facebook.github.io/immutable-js/)
-		- [React Drag and Drop](http://react-dnd.github.io/react-dnd/)
-		- [React Sticky Node](https://github.com/yahoo/react-stickynode)
-	- View
-		- [Material-UI](http://www.material-ui.com/)
-		- [Semantic-UI](https://github.com/Semantic-Org/Semantic-UI-React)
-		
-* Back-End:
-	- [Nodejs](https://nodejs.org/en/)
-	
-* Database:
-	- [Mongodb](https://nodejs.org/en/)
-	
-
-### Possible Issues
-#### Windows
-**If you get the error**
-
-```bash
-Fatal Error: spawn cmd ENOENT
-```
-Add `C:\Windows\System32\` to the `PATH` Environment variable
-
-
-
 ## Progress Log
 
 ### Week 1
@@ -91,3 +39,4 @@ Goal: Fix bugs. Integrate algorithm into backend. Connect front end with API end
 3) Created ability to upload list of users - Joseph Livni
 4) Made final connections between the backend and the front end - Joseph Livni, Rui Tu
 5) Added ability for database to store front end user card position state - Joseph Livni
+
