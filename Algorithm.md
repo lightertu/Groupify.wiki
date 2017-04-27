@@ -10,7 +10,7 @@ Here, we would to show the reliability and goodness of our algorithm by giving y
 <img width="400" alt="screen shot 2017-04-27 at 11 05 35" src="https://cloud.githubusercontent.com/assets/13021095/25497455/7f3b7b4a-2b39-11e7-87f1-1a12bcc9e318.png">
 
 
-The another thing we want to say is FreeTime rate. FreeTime rate is easy to understand. We have five days on Weekdays. If we are free on three of them, then the FreeTime rate is 3/5.
+The another thing we want to say is FreeTime rate. FreeTime rate is easy to understand. We have five days on Weekdays. If we are free on three of them, then the FreeTime rate is 3/5. 
 
 
 We have three graphs following. They indicates how the success rates look if we run one thousand time (for each time, we generate 50 people with random free time). The difference of these graphs are the freeTime rate. In the first graph, the freeTime rate is 33%. In the second one, it is 40%. In the last one, we are comparing these two cases.
@@ -27,9 +27,11 @@ When the freeTime rate is 40%, the mean of success rate is 80%. The minimum is 5
 
 Here, we directly compare the performances between 33% freeTime rate and 40% freeTime rate. Going up only 7% in freeTime increases the performance of our algorithm rapidly.
 
-One is when the freeTime rate is increasing, the success will be increasing.
+Now, we get that the freeTime rate is an important factor for our performance. We generate the following graph to show the how the success rates will work as the freeTime rate is increasing. 
 
 <img width="700" alt="sr_vs" src="https://cloud.githubusercontent.com/assets/13021095/25497875/cc9ff162-2b3a-11e7-8d3e-8a33423f7d18.png">
+
+From the above graph, it can be easily found that our greedy algorithm works very well when the freeTime rate is larger than 35%. When the freeTime rate is lower than 35%, we think the reason that
 
 ## Files and Testing
 If you want to see my codes, please type the following URL in the top bar of your browser.
