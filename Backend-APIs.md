@@ -163,3 +163,9 @@ axios.post('/api/groups', {
 ```
 http://localhost:3000/api/groups/{form id}
 ```
+
+## Testing
+
+To test that a POST or PUT to the database was successful simply go to that resource endpoint in your browser excluding any possible id extension. It should return the data in a json format and you can see if your data is there. 
+### Example
+If you make an update at localhost:3000/api/groups/{form id} go to localhost:3000/api/groups
