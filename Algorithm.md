@@ -11,14 +11,15 @@ All the codes about algorithm is in the direction:
 |
 └───server
 │   ├── algorithms
-│   │   ├── greedy_algorithm.js
-│   │   ├── RandomUserGenerator.js
-│   │   ├── test_greedy_Algorithm.js
-|   |   ├── testResult.txt
-│   │   ├── testResult2.txt
-│   │   ├── testResult3.txt
-│   │   └── randomAlgorithm.js
+│   │   ├── greedy_algorithm.js       -> the greedy algorithm is written in it
+│   │   ├── RandomUserGenerator.js    -> generate users with random free time
+│   │   ├── test_greedy_Algorithm.js  -> you can test the algorithm by running this file
+|   |   ├── testResult.txt           |
+│   │   ├── testResult2.txt          |-> some test result files
+│   │   ├── testResult3.txt          |
+│   │   └── randomAlgorithm.js        -> algorithm to randomly group people (we don't use it for now)
 ```
+The algorithm is written in the file "greedy_algorithm.js"; and we can run "test_greedy_Algorithm.js" to test it.
 
 ## Reliability and Goodness
 Here, we would to show the reliability and goodness of our algorithm by giving you our test result. One thing we need to define first is the success rate. What is success rate? For each group, if the group has at least one common meeting time, we call the group "a success one".
