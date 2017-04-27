@@ -87,6 +87,7 @@ use: make it easier for the user to find the specified group
 4. auto email list of students link of survey
 5. Maintain state of drag and drop interfact
 6. Return class data that has gone through a team organization algorithm
+7. Store user survey results
 
 
 # 3. API Endpoints
