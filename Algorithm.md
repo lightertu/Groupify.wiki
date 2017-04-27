@@ -7,7 +7,7 @@ Our algorithm is greedy. That means that we don't compare all the grouping schem
 * We can group the people with many meeting time at last.
 * People with less meeting time can be grouped at first. 
 
-The complexity time of our algorithm is O[n^2 * log(n)]
+The complexity time of our algorithm is O[n^2 * log(n)].
 
 ## Reliability and Goodness
 ### Success Rate and FreeTime Rate
@@ -91,6 +91,6 @@ node test_greedy_Algorithm.js
 ```
 
 ## Conclusion
-
+Our greedy algorithm not only runs very quick, but also has good success rate. We think it is the best one in our class
 
 
