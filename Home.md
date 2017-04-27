@@ -1,4 +1,8 @@
-# Project Summary
+# Welcome to the Project Wiki
+Deployment instruction can be found in README.
 
-## Project tour
-Our MVP is a drag and drop user interface to help the activity organizer group people into different teams.
+### Architecture
+
+* [MVP Features]()
+* [Back End APIs]()
+* [Alogrithm]()
