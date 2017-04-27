@@ -4,6 +4,33 @@ The algorithm of TeamDivider is based on time. We think the meeting time is the 
 ## Greedy
 In addition, our algorithm is greedy. That means that we don't compare all the grouping schemas to get the optimal one; but always group the people who have the least meeting time with others at each time. This makes sure that we can group the people with many meeting time at last, and that the people with less meeting time can be grouped at first.
 
+## Reliability and Goodness
+Here, we would to show the reliability and goodness of our algorithm by giving you our test result. One thing we need to define first is the success rate. What is success rate? For each group, if the group has at least one common meeting time, we call the group "a success one".
+
+<img width="583" alt="screen shot 2017-04-27 at 11 05 35" src="https://cloud.githubusercontent.com/assets/13021095/25497455/7f3b7b4a-2b39-11e7-87f1-1a12bcc9e318.png">
+
+
+The another thing we want to say is FreeTime rate. FreeTime rate is easy to understand. We have five days on Weekdays. If we are free on three of them, then the FreeTime rate is 3/5.
+
+
+We have three graphs following. They indicates how the success rates look if we run one thousand time (for each time, we generate 50 people with random free time). The difference of these graphs are the freeTime rate. In the first graph, the freeTime rate is 33%. In the second one, it is 40%. In the last one, we are comparing these two cases.
+
+<img width="779" alt="success rate when freeTime = 33%" src="https://cloud.githubusercontent.com/assets/13021095/25500954/cb18504a-2b45-11e7-8c89-d212bbb44410.png">
+
+When the freeTime rate is 33%, the mean of the success rate is 65%. The minimum is about 20% and the maximum is 100%.
+
+<img width="776" alt="success rate when freeTime = 40%" src="https://cloud.githubusercontent.com/assets/13021095/25496652/8ece1cf0-2b36-11e7-91b8-1834463de6ac.png">
+
+When the freeTime rate is 40%, the mean of success rate is 80%. The minimum is 50%. You can see that our algorithm performs better when the freeTime rate goes up. 
+
+<img width="819" alt="33% vs 40%" src="https://cloud.githubusercontent.com/assets/13021095/25496907/93d341e8-2b37-11e7-9d8f-90bcd34c3aa7.png">
+
+Here, we directly compare the performances between 33% freeTime rate and 40% freeTime rate. Going up only 7% in freeTime increases the performance of our algorithm rapidly.
+
+One is when the freeTime rate is increasing, the success will be increasing.
+
+<img width="808" alt="sr_vs" src="https://cloud.githubusercontent.com/assets/13021095/25497875/cc9ff162-2b3a-11e7-8d3e-8a33423f7d18.png">
+
 ## Files and Testing
 All the codes about algorithm is in the direction: 
 ```
@@ -34,38 +61,16 @@ The second function is similar to the first one; however, it will run multiple t
 ```
 Test_Mutiple_Times(NumOfIterators, NumOfPeople, SizeOfGroups, TimeSlots, FreeTimeRate);
 ```
-
-
-
-
-## Reliability and Goodness
-Here, we would to show the reliability and goodness of our algorithm by giving you our test result. One thing we need to define first is the success rate. What is success rate? For each group, if the group has at least one common meeting time, we call the group "a success one".
-
-<img width="583" alt="screen shot 2017-04-27 at 11 05 35" src="https://cloud.githubusercontent.com/assets/13021095/25497455/7f3b7b4a-2b39-11e7-87f1-1a12bcc9e318.png">
-
-
-The another thing we want to say is FreeTime rate. FreeTime rate is easy to understand. We have five days on Weekdays. If we are free on three of them, then the FreeTime rate is 3/5.
-
-
-We have three graphs following. They indicates how the success rates look if we run one thousand time (for each time, we generate 50 people with random free time). The difference of these graphs are the freeTime rate. In the first graph, the freeTime rate is 33%. In the second one, it is 40%. In the last one, we are comparing these two cases.
-
-<img width="779" alt="success rate when freeTime = 33%" src="https://cloud.githubusercontent.com/assets/13021095/25500954/cb18504a-2b45-11e7-8c89-d212bbb44410.png">
-
-When the freeTime rate is 33%, the mean of the success rate is 65%. The minimum is about 20% and the maximum is 100%.
-
-<img width="776" alt="success rate when freeTime = 40%" src="https://cloud.githubusercontent.com/assets/13021095/25496652/8ece1cf0-2b36-11e7-91b8-1834463de6ac.png">
-
-When the freeTime rate is 40%, the mean of success rate is 80%. The minimum is 50%. You can see that our algorithm performs better when the freeTime rate goes up. 
-
-<img width="819" alt="33% vs 40%" src="https://cloud.githubusercontent.com/assets/13021095/25496907/93d341e8-2b37-11e7-9d8f-90bcd34c3aa7.png">
-
-Here, we directly compare the performances between 33% freeTime rate and 40% freeTime rate. Going up only 7% in freeTime increases the performance of our algorithm rapidly.
-
+For each of the parameter, we have a global variable with the same name. Here is the explanation of the parameter:
+```
+NumOfIterators -> how many times you want to iterate
+NumOfPeople    -> for each time, how many number of people you want to test with
+SizeOfGroups   -> for each time and each group, how big you want the group to be?
+TimeSlots      -> How do you define the time. 
+FreeTimeRate   -> We have five days on Weekdays. If we are free on three of them, then the FreeTime rate is 3/5.
+```
 
 ## Conclusion
 
-One is when the freeTime rate is increasing, the success will be increasing.
-
-<img width="808" alt="sr_vs" src="https://cloud.githubusercontent.com/assets/13021095/25497875/cc9ff162-2b3a-11e7-8d3e-8a33423f7d18.png">
 
 
