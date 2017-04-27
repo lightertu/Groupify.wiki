@@ -2,7 +2,10 @@
 The algorithm of TeamDivider is based on time. We think the meeting time is the most important factor for a team. If a group team have no common meeting time, how can they share their thoughts? Skype and Slack may be alternative ways, but they are not perfect. Therefore, The principle of our algorithm is to make sure every group have at least one available meeting time.
 
 ## Greedy
-In addition, our algorithm is greedy. That means that we don't compare all the grouping schemas to get the optimal one; but always group the people who have the least meeting time with others at each time. This makes sure that we can group the people with many meeting time at last, and that the people with less meeting time can be grouped at first.
+Our algorithm is greedy. That means that we don't compare all the grouping schemas to get the optimal one; but always group the people who have the least meeting time with others at each time.This makes sure three things:
+* The algorithm can run very quickly (the complexity time is O[n^2 * log(n)]).
+* We can group the people with many meeting time at last.
+* People with less meeting time can be grouped at first. 
 
 ## Reliability and Goodness
 ### Success Rate and FreeTime Rate
