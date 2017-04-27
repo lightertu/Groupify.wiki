@@ -21,6 +21,8 @@ We have three graphs following. They indicates how the success rates look if we 
 
 <img width="819" alt="33% vs 40%" src="https://cloud.githubusercontent.com/assets/13021095/25496907/93d341e8-2b37-11e7-9d8f-90bcd34c3aa7.png">
 
+From these, we can find two things. One is when the freeTime rate is increasing, the success will be increasing
+
 
 ## Conclusion
 
