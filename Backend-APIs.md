@@ -63,6 +63,25 @@ use: make it easier for the user to find the specified group
 
 # 2. Server Architecture
 
+## Server File Layout
+
+* ./server
+* &nbsp;&nbsp;&nbsp;&nbsp;./routes - contains api routing system
+* &nbsp;&nbsp;&nbsp;&nbsp;./controllers - contains controllers that api routes to 
+* &nbsp;&nbsp;&nbsp;&nbsp;./models - contains mongodb schema
+* &nbsp;&nbsp;&nbsp;&nbsp;./algorithms - contains algorithm module and test suit
+* &nbsp;&nbsp;&nbsp;&nbsp;main.js - the core server that everything is run through
+
+## ./controllers
+
+1. GroupController.js - determines how to handle API calls to **localhost:3000/api/groups**
+2. StudentController.js - determines how to handle API calls to **localhost:3000/api/students**
+3. StudentGroupUpdateController.js - determines how to handle API calls to **localhost:3000/api/studentUpdate**
+4. index.js - creates exportable module of all of the controllers
+
+    
+
+
 # 3. API Endpoints
 
 ## Grab all Groups
