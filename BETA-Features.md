@@ -21,3 +21,4 @@ coded. To send from your email go to ``./server/GroupController.js and replace '
 11. Click the generate button to generate the survey link and email the list of students that you uploaded.
 12. you can copy and past the link and see that a custom survey has been generated. 
 13. If you go to **localhost:3000/api/groups** and **localhost:3000/api/groups** you can see the results of what you just did. 
+14. You can also click Dashboard and see the group and survey you generated. The group link does not currently function.
