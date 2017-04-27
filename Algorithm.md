@@ -11,13 +11,13 @@ All the codes about algorithm is in the direction:
 |
 └───server
 │   ├── algorithms
-│   │   ├── RandomUserGenerator.js
 │   │   ├── greedy_algorithm.js
-│   │   ├── randomAlgorithm.js
+│   │   ├── RandomUserGenerator.js
 │   │   ├── test_greedy_Algorithm.js
 |   |   ├── testResult.txt
 │   │   ├── testResult2.txt
-│   │   └── testResult3.txt
+│   │   ├── testResult3.txt
+│   │   └── randomAlgorithm.js
 ```
 
 ## Reliability and Goodness
