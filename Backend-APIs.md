@@ -79,7 +79,14 @@ use: make it easier for the user to find the specified group
 3. StudentGroupUpdateController.js - determines how to handle API calls to **localhost:3000/api/studentUpdate**
 4. index.js - creates exportable module of all of the controllers
 
-    
+## Server Capabilities
+
+1. Create a new class
+2. Update a class
+3. Generate Custom surveys
+4. auto email list of students link of survey
+5. Maintain state of drag and drop interfact
+6. Return class data that has gone through a team organization algorithm
 
 
 # 3. API Endpoints
