@@ -10,7 +10,7 @@ Here, we would to show the reliability and goodness of our algorithm by giving y
 The another thing we want to say is FreeTime rate. FreeTime rate is easy to understand. We have five days on Weekdays. If we are free on three of them, then the FreeTime rate is 3/5.
 
 
-The following three graphs indicates how the success rate.
+We have three graphs following. They indicates how the success rates look if we run one thousand time (for each time, we generate 50 people with random free time). The difference of these graphs are the freeTime rate. In the first graph, the freeTime rate is 25%. In the second one, it is 40%. In the last one, we compare two different cases with different freeTime rate.
 
 <img width="795" alt="success rate when freeTime = 25%" src="https://cloud.githubusercontent.com/assets/13021095/25496621/6e54433c-2b36-11e7-9c00-316b5ec40659.png">
 
