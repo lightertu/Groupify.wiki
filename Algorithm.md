@@ -23,13 +23,19 @@ The algorithm is written in the file "greedy_algorithm.js".
 And we can run "test_greedy_Algorithm.js" to test it.
 
 In the "test_greedy_Algorithm.js", we have two function:
+
+The first function is used to generate users and to group them, print the "success rate".
 ```
 Test_For_Only_One_Time(NumOfPeople, SizeOfGroups, TimeSlots, FreeTimeRate)
+```
+
+The second function is similar to the first one; however, it will run multiple times and print "success rate" for each time.
+
+```
 Test_Mutiple_Times(NumOfIterators, NumOfPeople, SizeOfGroups, TimeSlots, FreeTimeRate);
 ```
-The first function is used to generate users and to group them, print the "success rate".
-The second function is similar to the first one; however, it will run multiple times and print "success rate" for each time.
-and we have some global variables for you to change.
+
+
 
 
 ## Reliability and Goodness
