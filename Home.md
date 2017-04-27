@@ -4,6 +4,7 @@ Deployment instruction can be found in README.
 ### Architecture
 <img width="809" alt="architecture view" src="https://cloud.githubusercontent.com/assets/11642176/25503155/245b715c-2b4e-11e7-849f-2c0b6f385403.png">
 
+### Details
 * [MVP Features]()
 * [Back End APIs]()
 * [Alogrithm]()
