@@ -7,7 +7,9 @@ Our algorithm is greedy. That means that we don't compare all the grouping schem
 * We can group the people with many meeting time at last.
 * People with less meeting time can be grouped at first. 
 
-The complexity time of our algorithm is O[n^2 * log(n)].
+The complexity time of our algorithm is:
+
+<img width="142" alt="screen shot 2017-04-27 at 14 58 14" src="https://cloud.githubusercontent.com/assets/13021095/25506134/051ad24a-2b5a-11e7-99cb-b60be0abee37.png">
 
 ## Reliability and Goodness
 ### Success Rate and FreeTime Rate
