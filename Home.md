@@ -9,3 +9,4 @@ Deployment instruction can be found in README.
 * [Back End APIs](https://github.com/lightertu/TeamDivider/wiki/Backend-APIs)
 * [Beta Features (Not in MVP)](https://github.com/lightertu/TeamDivider/wiki/MVP-Features)
 * [MVP Features](https://github.com/lightertu/TeamDivider/wiki/MVP-Features)
+* [Progress Log](https://github.com/lightertu/TeamDivider/wiki/Progress-Log)
