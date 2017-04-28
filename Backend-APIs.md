@@ -20,8 +20,8 @@ use: access emails of all students for automated emailer
 
 row:
 1. form
-* contains: string of form id associated with the group
-* use: this id is needed on the front end to find the group associated with the form and update the group
+    * contains: string of form id associated with the group
+    * use: this id is needed on the front end to find the group associated with the form and update the group
 2. students
 * contains: array of students and their corresponding survey responses
 * This is what a student object can look like:
