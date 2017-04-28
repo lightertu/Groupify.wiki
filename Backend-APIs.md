@@ -70,6 +70,33 @@ row:
 # 2. Server Architecture
 
 ## Server File Layout
+```
+server
+├── algorithms
+│   ├── RandomUserGenerator.js
+│   ├── greedy_algorithm.js
+│   ├── randomAlgorithm.js
+│   ├── testResult.txt
+│   ├── testResult2.txt
+│   ├── testResult3.txt
+│   └── test_greedy_Algorithm.js
+├── controllers
+│   ├── EmailController.js
+│   ├── GroupController.js
+│   ├── StudentController.js
+│   ├── StudentGroupUpdateController.js
+│   └── index.js
+├── main.js
+├── models
+│   ├── Activity.js
+│   ├── Group.js
+│   ├── Participant.js
+│   └── Student.js
+└── routes
+    ├── README.txt
+    ├── api.js
+    └── login.js
+```
 
 * ./server
 * &nbsp;&nbsp;&nbsp;&nbsp;./routes - contains api routing system
