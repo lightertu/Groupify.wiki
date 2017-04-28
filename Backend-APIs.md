@@ -98,12 +98,12 @@ server
     └── login.js
 ```
 
-* ./server
-* &nbsp;&nbsp;&nbsp;&nbsp;./routes - contains api routing system
-* &nbsp;&nbsp;&nbsp;&nbsp;./controllers - contains controllers that api routes to 
-* &nbsp;&nbsp;&nbsp;&nbsp;./models - contains mongodb schema
-* &nbsp;&nbsp;&nbsp;&nbsp;./algorithms - contains algorithm module and test suit
-* &nbsp;&nbsp;&nbsp;&nbsp;main.js - the core server that everything is run through
+* `./server`
+* `./routes` - contains api routing system
+* `./controllers` - contains controllers that api routes to 
+* `./models` - contains mongodb schema
+* `./algorithms` - contains algorithm module and test suit
+* `main.js` - the core server that everything is run through
 
 ## ./controllers
 
