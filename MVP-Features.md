@@ -13,4 +13,5 @@ localhost:3000/activity/cis422
 ### What does not work
 * The day use in that application is randomly generated for demo purpose.
 * The filter bar is not working yet.
+* Sending email button isn't hooked up with the back-end yet.
 * Responsive Webpage (Does not work well in small windows) Using our app in mobile isn't the common case
