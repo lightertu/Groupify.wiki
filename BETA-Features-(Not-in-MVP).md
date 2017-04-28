@@ -27,9 +27,11 @@ coded. To send from your email go to ``./server/GroupController.js and replace '
 
 <img width="958" alt="welcome" src="https://cloud.githubusercontent.com/assets/15317353/25510388/92101ec0-2b74-11e7-92b1-02f0ae396a77.PNG">
 
-<img width="960" alt="welcome_survey" src="https://cloud.githubusercontent.com/assets/15317353/25510411/bb6ea70a-2b74-11e7-9312-e0e14e71e63c.PNG">
 
-<img width="960" alt="welcome2" src="https://cloud.githubusercontent.com/assets/15317353/25510416/c9029c32-2b74-11e7-952c-13c5a4179dfe.PNG">
+<img width="958" alt="welcome6" src="https://cloud.githubusercontent.com/assets/15317353/25510658/ad8894b4-2b76-11e7-86c8-8ff83d361015.PNG">
+
+<img width="958" alt="survey" src="https://cloud.githubusercontent.com/assets/15317353/25510665/c03eaf30-2b76-11e7-9b31-feed6bfb99e7.PNG">
+
 
 <img width="960" alt="email" src="https://cloud.githubusercontent.com/assets/15317353/25510452/0607f136-2b75-11e7-8c2d-952850f9bb02.PNG">
 
