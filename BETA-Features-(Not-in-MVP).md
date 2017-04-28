@@ -30,3 +30,7 @@ coded. To send from your email go to ``./server/GroupController.js and replace '
 <img width="960" alt="welcome_survey" src="https://cloud.githubusercontent.com/assets/15317353/25510411/bb6ea70a-2b74-11e7-9312-e0e14e71e63c.PNG">
 
 <img width="960" alt="welcome2" src="https://cloud.githubusercontent.com/assets/15317353/25510416/c9029c32-2b74-11e7-952c-13c5a4179dfe.PNG">
+
+<img width="960" alt="email" src="https://cloud.githubusercontent.com/assets/15317353/25510452/0607f136-2b75-11e7-8c2d-952850f9bb02.PNG">
+
+
