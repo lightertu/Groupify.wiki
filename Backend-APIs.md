@@ -107,10 +107,10 @@ server
 
 ## ./controllers
 
-1. GroupController.js - determines how to handle API calls to **localhost:3000/api/groups**
-2. StudentController.js - determines how to handle API calls to **localhost:3000/api/students**
-3. StudentGroupUpdateController.js - determines how to handle API calls to **localhost:3000/api/studentUpdate**
-4. index.js - creates exportable module of all of the controllers
+1. `GroupController.js` - determines how to handle API calls to `localhost:3000/api/groups`
+2. `StudentController.js` - determines how to handle API calls to `localhost:3000/api/students`
+3. `StudentGroupUpdateController.js` - determines how to handle API calls to `localhost:3000/api/studentUpdate`
+4. `index.js` - creates exportable module of all of the controllers
 
 ## Server Capabilities
 
