@@ -15,3 +15,40 @@ localhost:3000/activity/cis422
 * The filter bar is not working yet.
 * Sending email button isn't hooked up with the back-end yet.
 * Responsive Webpage (Does not work well in small windows) Using our app in mobile isn't the common case
+
+
+### MVP Strcuture
+```
+src/routes/Activity/
+├── components
+│   ├── ActivityView.js
+│   ├── FilterMenu
+│   │   ├── FilterMenu.js
+│   │   └── index.js
+│   ├── GroupCard
+│   │   ├── GroupCard.js
+│   │   ├── MatchingStatusSegments
+│   │   │   ├── AvailabilitySegment.js
+│   │   │   ├── SkillCountSegment.js
+│   │   │   └── index.js
+│   │   ├── assets
+│   │   │   └── emptySpot.png
+│   │   └── index.js
+│   ├── ParticipantListSidebar
+│   │   ├── ParticipantListSidebar.js
+│   │   └── index.js
+│   ├── ParticipantProfilePopup
+│   │   ├── ParticipantProfilePopup.js
+│   │   └── index.js
+│   └── smartLayoutParams.js
+├── constants
+│   └── ParticipantTypes.js
+├── containers
+│   └── ActivityContainer.js
+├── index.js
+└── modules
+    ├── LanguageColorMap.js
+    ├── UserGenerator.js
+    ├── actions.js
+    └── reducer.js
+```
