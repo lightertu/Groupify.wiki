@@ -25,23 +25,29 @@ row:
 2. students
     * contains: array of students and their corresponding survey responses
     * This is what a student object can look like:
-`{`
-`firstName: "test",`
-`lastName: "test",`
-`email: "",`
-`languages: [ ],`
-`meetingTimes: [`
-`false,`
-`false,`
-`false,`
-`false,`
-`true,`
-`false,`
-`true`
-`],`
-`requests: [ ],`
-`groupNumber: -1`
-`}`
+```
+{  
+   firstName:"test",
+   lastName:"test",
+   email:"",
+   languages:[  
+
+   ],
+   meetingTimes:[  
+      false,
+      false,
+      false,
+      false,
+      true,
+      false,
+      true
+   ],
+   requests:[  
+
+   ],
+   groupNumber:-1
+}
+```
 3. color
     * contains: string of the random color chosen to style the card that represents this group in the UI
     * use: styling
@@ -168,4 +174,4 @@ http://localhost:3000/api/groups/{form id}
 
 To test that a POST or PUT to the database was successful simply go to that resource endpoint in your browser excluding any possible id extension. It should return the data in a json format and you can see if your data is there. 
 ### Example
-If you make an update at localhost:3000/api/groups/{form id} go to localhost:3000/api/groups
+If you make an update at `localhost:3000/api/groups/{form id}` go to `localhost:3000/api/groups`
