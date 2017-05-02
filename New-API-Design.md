@@ -18,11 +18,10 @@ GET https://{server_addr}/api/user/{user_id}/activities
 POST {payload} https://{server_addr}/api/user/{user_id}/activities
 ```
 
-Get, Create, Delete Surveys of a user
+Get and Create Surveys of a user
 ```
 GET https://{server_addr}/api/user/{user_id}/surveys
 POST {payload} https://{server_addr}/api/user/{user_id}/surveys
-Delete {payload} https://{server_addr}/api/user/{user_id}/survey/{survey_id}
 ```
 
 Get, Create, and Delete Users in an activity.
