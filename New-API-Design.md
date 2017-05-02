@@ -31,6 +31,7 @@ POST {payload} https://{server_addr}/api/user/{user_id}/activity/{activity_id}/p
 DELETE https://{server_addr}/api/user/{user_id}/activity/{activity_id}/participant/{user_id}
 ```
 
+Get and Update a User's profile
 ```
 GET https://{server_addr}/api/user/{user_id}/profile
 PUT {payload} https://{server_addr}/api/user/{user_id}/profile  
