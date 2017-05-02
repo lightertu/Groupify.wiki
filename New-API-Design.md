@@ -18,15 +18,16 @@ GET https://{server_addr}/api/user/{user_id}/activities
 POST {payload} https://{server_addr}/api/user/{user_id}/activities
 ```
 
-Get all the survey of a user, and Create a survey
+Get, Create, Delete Surveys of a user
 ```
 GET https://{server_addr}/api/user/{user_id}/surveys
 POST {payload} https://{server_addr}/api/user/{user_id}/surveys
+Delete {payload} https://{server_addr}/api/user/{user_id}/survey/{survey_id}
 ```
 
-Get all Participants data by activity id
+Get, Create, and Delete Users in an activity.
 ```
-GET https://{server_addr}/api/user/{user_id}/activity/{activity_id}/users
+GET https://{server_addr}/api/user/{user_id}/activity/{activity_id}/participants
 POST {payload} https://{server_addr}/api/user/{user_id}/activity/{activity_id}/participants
 DELETE https://{server_addr}/api/user/{user_id}/activity/{activity_id}/participant/{user_id}
 ```
