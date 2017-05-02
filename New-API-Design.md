@@ -23,3 +23,8 @@ Get all the survey of a user, and Create a survey
 GET https://{server_addr}/api/user/{user_id}/surveys
 POST {payload} https://{server_addr}/api/user/{user_id}/surveys
 ```
+
+Added a participant to an activity
+```
+POST {payload} https://{server_addr}/api/user/{user_id}/activity/{activity_id}/responseCode/{responseCode_id}
+```
