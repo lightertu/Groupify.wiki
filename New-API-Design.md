@@ -24,7 +24,9 @@ GET https://{server_addr}/api/user/{user_id}/surveys
 POST {payload} https://{server_addr}/api/user/{user_id}/surveys
 ```
 
-Added a participant to an activity
+Get all Participants data by activity id
 ```
-POST {payload} https://{server_addr}/api/user/{user_id}/activity/{activity_id}/responseCode/{responseCode_id}
+GET https://{server_addr}/api/user/{user_id}/activity/{activity_id}/users
+POST {payload} https://{server_addr}/api/user/{user_id}/activity/{activity_id}/participants
+DELETE https://{server_addr}/api/user/{user_id}/activity/{activity_id}/participant/{user_id}
 ```
