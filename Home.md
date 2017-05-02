@@ -3,7 +3,6 @@ Deployment instruction can be found in README.
 
 ### Details
 * [Wire Frame](https://app.moqups.com/turui1231@gmail.com/Y1CeIfxHBL/view)
-
 * [Alogrithm](https://github.com/lightertu/TeamDivider/wiki/Algorithm)
 * [Back End APIs](https://github.com/lightertu/TeamDivider/wiki/Backend-APIs)
 * [Beta Features (Not in MVP)](https://github.com/lightertu/TeamDivider/wiki/BETA-Features-(Not-in-MVP))
