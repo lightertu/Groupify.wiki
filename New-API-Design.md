@@ -26,15 +26,19 @@ POST {payload} https://{server_addr}/api/activities
 
 Get and Create Surveys of a user
 ```
+we leave user_id in the payload
+
 GET https://{server_addr}/api/user/{user_id}/surveys
 POST {payload} https://{server_addr}/api/user/{user_id}/surveys
 ```
 
 Get, Create, and Delete Users in an activity.
 ```
+we leave user_id in the payload
+
 GET https://{server_addr}/api/user/{user_id}/activity/{activity_id}/participants
-POST {payload} https://{server_addr}/api/user/{user_id}/activity/{activity_id}/participants
-DELETE https://{server_addr}/api/user/{user_id}/activity/{activity_id}/participant/{user_id}
+POST {payload} https://{server_addr}/api/activity/{activity_id}/participants
+DELETE https://{server_addr}/api/activity/{activity_id}/participant/{user_id}
 ```
 
 Get and Update a User's profile
