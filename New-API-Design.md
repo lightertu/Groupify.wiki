@@ -1,5 +1,11 @@
 Note: we cannot include user_id in the route because it is insecure, to get user id we can get it from JWT (JSON Web Token)
 
+```
+POST https://{server_addr}/api/login
+
+POST https://{server_addr}/api/signup
+```
+
 Get, Delete, Update a particular Activity infomation
 ```
 GET https://{server_addr}/api/activities/:activity_id
