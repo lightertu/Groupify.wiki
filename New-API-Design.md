@@ -38,6 +38,7 @@ GET https://{server_addr}/api/activities
 POST {payload} https://{server_addr}/api/activities
 ```
 
+### User's Surveys
 Get and Create Surveys of a user not implemented in MVP
 ```
 GET https://{server_addr}/api/surveys
@@ -45,7 +46,7 @@ GET https://{server_addr}/api/surveys
 POST {payload} https://{server_addr}/api/surveys
 ```
 
-## Input Module
+## Participants
 Get, Create, and Delete participants in an activity.
 ```
 GET https://{server_addr}/api/activity/:activity_id/participants
