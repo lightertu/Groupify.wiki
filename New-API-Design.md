@@ -11,9 +11,9 @@ PUT {payload} https://{server_addr}/api/activities/:activity_id
 
 Get, Delete, and Update a particular survey
 ```
-GET https://{server_addr}/api/surveys/{survey_id}
+GET https://{server_addr}/api/surveys/:survey_id
 
-DELETE https://{server_addr}/api/surveys/{survey_id}
+DELETE https://{server_addr}/api/surveys/:survey_id
 
 PUT {payload} https://{server_addr}/api/surveys/{survey_id}
 ```
