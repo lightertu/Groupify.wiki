@@ -3,65 +3,71 @@ Note: we cannot include user_id in the route because it is insecure, to get user
 ## auth
 ### login
 ```
-POST https://{server_addr}/api/auth/login
+POST    https://{server_addr}/api/auth/login
 ```
 
 ### sign up
 ```
-POST https://{server_addr}/api/auth/signup
+POST    https://{server_addr}/api/auth/signup
 ```
 
 ### reset password
 ```
-POST https://{server_addr}/api/auth/resetpassword
+POST    https://{server_addr}/api/auth/resetpassword
 ```
 
 ## activities
 Get all the activities of a user, and Create an activity
 ```
-GET https://{server_addr}/api/activities
+GET     https://{server_addr}/api/activities
 
-POST {payload} https://{server_addr}/api/activities
+POST    https://{server_addr}/api/activities
 ```
 
 ### :activity_id
 Get, Delete, Update a particular Activity infomation
 ```
-GET https://{server_addr}/api/activities/:activity_id
+GET    https://{server_addr}/api/activities/:activity_id
 
 DELETE https://{server_addr}/api/activities/:activity_id
 
-PUT {payload} https://{server_addr}/api/activities/:activity_id
+PUT    https://{server_addr}/api/activities/:activity_id
 ```
 
 #### participants
-Get, Create, and Delete participants in an activity.
+Get, Create, participants in an activity.
 ```
-GET https://{server_addr}/api/activity/:activity_id/participants
+GET    https://{server_addr}/api/activity/:activity_id/participants
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!再琢磨
-POST {payload} https://{server_addr}/api/activities/{activity_id}/participants
+POST   https://{server_addr}/api/activities/{activity_id}/participants
 
 DELETE https://{server_addr}/api/activities/:activity_id/participant/:participant_id
 ```
 
+##### :participant_id
+```
+POST   https://{server_addr}/api/activities/:activity_id/participant/:participant_id
+
+DELETE https://{server_addr}/api/activities/:activity_id/participant/:participant_id
+```
 
 ## surveys
 Get and Create Surveys of a user not implemented in MVP
 ```
-GET https://{server_addr}/api/surveys
+GET  https://{server_addr}/api/surveys
 
-POST {payload} https://{server_addr}/api/surveys
+POST https://{server_addr}/api/surveys
 ```
 
 ### :survey_id
 Get, Delete, and Update a particular survey
 ```
-GET https://{server_addr}/api/surveys/:survey_id
+GET    https://{server_addr}/api/surveys/:survey_id
+
+PUT    https://{server_addr}/api/surveys/:survey_id
 
 DELETE https://{server_addr}/api/surveys/:survey_id
-
-PUT {payload} https://{server_addr}/api/surveys/:survey_id
 ```
 
 ## User
