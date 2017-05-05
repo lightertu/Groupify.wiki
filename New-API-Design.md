@@ -10,6 +10,7 @@ POST https://{server_addr}/api/resetpassword
 
 ## Management Module
 
+### Specific Activity Infomation
 Get, Delete, Update a particular Activity infomation
 ```
 GET https://{server_addr}/api/activities/:activity_id
@@ -19,6 +20,7 @@ DELETE https://{server_addr}/api/activities/:activity_id
 PUT {payload} https://{server_addr}/api/activities/:activity_id
 ```
 
+### Specific Survey Infomation
 Get, Delete, and Update a particular survey
 ```
 GET https://{server_addr}/api/surveys/:survey_id
@@ -28,6 +30,7 @@ DELETE https://{server_addr}/api/surveys/:survey_id
 PUT {payload} https://{server_addr}/api/surveys/:survey_id
 ```
 
+### User's Activities
 Get all the activities of a user, and Create an activity
 ```
 GET https://{server_addr}/api/activities
