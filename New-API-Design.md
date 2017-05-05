@@ -15,7 +15,7 @@ GET https://{server_addr}/api/surveys/:survey_id
 
 DELETE https://{server_addr}/api/surveys/:survey_id
 
-PUT {payload} https://{server_addr}/api/surveys/{survey_id}
+PUT {payload} https://{server_addr}/api/surveys/:survey_id
 ```
 
 Get all the activities of a user, and Create an activity
