@@ -42,6 +42,7 @@ GET https://{server_addr}/api/surveys
 POST {payload} https://{server_addr}/api/surveys
 ```
 
+## Input Module
 Get, Create, and Delete participants in an activity.
 ```
 GET https://{server_addr}/api/activity/:activity_id/participants
