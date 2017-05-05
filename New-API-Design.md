@@ -4,6 +4,8 @@ Note: we cannot include user_id in the route because it is insecure, to get user
 POST https://{server_addr}/api/login
 
 POST https://{server_addr}/api/signup
+
+POST https://{server_addr}/api/resetpassword
 ```
 
 Get, Delete, Update a particular Activity infomation
@@ -31,7 +33,7 @@ GET https://{server_addr}/api/activities
 POST {payload} https://{server_addr}/api/activities
 ```
 
-Get and Create Surveys of a user
+Get and Create Surveys of a user not implemented in MVP
 ```
 GET https://{server_addr}/api/surveys
 
@@ -42,6 +44,7 @@ Get, Create, and Delete participants in an activity.
 ```
 GET https://{server_addr}/api/activity/:activity_id/participants
 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!再琢磨
 POST {payload} https://{server_addr}/api/activity/{activity_id}/participants
 
 DELETE https://{server_addr}/api/activity/:activity_id/participant/:participant_id
