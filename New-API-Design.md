@@ -45,5 +45,5 @@ Get and Update a User's profile
 ```
 GET https://{server_addr}/api/profile
 
-PUT {payload} https://{server_addr}/api//profile 
+PUT {payload} https://{server_addr}/api/profile 
 ```
