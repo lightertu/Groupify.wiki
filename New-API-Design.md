@@ -42,8 +42,6 @@ GET    https://{server_addr}/api/activity/:activity_id/participants
 POST   https://{server_addr}/api/activities/:activity_id/participants/regroup/:algorithmName
 
 POST   https://{server_addr}/api/activities/:activity_id/participants  # possible security issue
-
-DELETE https://{server_addr}/api/activities/:activity_id/participant/:participant_id
 ```
 
 ##### :participant_id
