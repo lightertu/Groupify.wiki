@@ -1,5 +1,7 @@
 ## Progress Log
 
+**NOTE：If you click the "Graphs" tab you need to subtract 10005 lines addition from Rui Tu's contribution because those are scaffolding code.**
+
 ### Week 1
 
 Goal: Finish first UI sprint. Focus on creating flexible React components. 
