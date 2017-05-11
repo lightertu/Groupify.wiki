@@ -1,0 +1,1 @@
+after we finish the basic of the project, we can provide a table or graph containing overall information of an activity. 
