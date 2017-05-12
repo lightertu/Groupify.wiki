@@ -74,6 +74,7 @@ DELETE https://{server_addr}/api/surveys/:survey_id
 Get and Update a User's profile [modified by Kai Huang in 5/12]
 ```
 //GET https://{server_addr}/api/user/profile
-GET https://{server_addr}/api/profile
+GET https://{server_addr}/api/user/profile
 
-PUT https://{server_addr}/user/api/profile
+//PUT https://{server_addr}/user/api/profile
+PUT https://{server_addr}/api/user/profile
