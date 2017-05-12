@@ -2,7 +2,7 @@
 1. with the same token, a user can reset other guys' password. The behavior should be redesign.
 2. ~~the last modified time doesn't change~~
 3. user "isdeleted": do it next week
-4. payload for updating user profile isn't dynamic. For example:
+4. payload for updating user profile isn't dynamic. And "email" cannot change currently. For example:
 ```
 {
    name: null, // if doesn't change, set it null
