@@ -9,4 +9,5 @@
    image: [buffer],
 }
 ```
+5. Profile-> "image" hasn't been check.
 
