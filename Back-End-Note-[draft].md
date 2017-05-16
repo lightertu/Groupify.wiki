@@ -11,4 +11,5 @@
 ```
 5. Profile-> "image" hasn't been check.
 6. Boundary check -> email, etc.
+7. Boundary check in createActivityContoller
 
