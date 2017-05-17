@@ -11,9 +11,9 @@ POST    https://{server_addr}/api/auth/login
 POST    https://{server_addr}/api/auth/signup
 ```
 
-### reset password
+### reset password [change from POST to PUT]
 ```
-POST    https://{server_addr}/api/auth/resetpassword
+PUT    https://{server_addr}/api/auth/resetpassword
 ```
 
 ## activities
