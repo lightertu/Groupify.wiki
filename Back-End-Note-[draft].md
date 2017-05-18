@@ -22,4 +22,4 @@ change from a to b
   error: ...
 }
 ```
-7. Impletement "endDate" function
+7. Implement "endDate" function
