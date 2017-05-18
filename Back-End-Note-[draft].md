@@ -1,8 +1,8 @@
 # Bugs Needed To Solve:
-1. with the same token, a user can reset other guys' password. The behavior should be redesign.
+1. ~~with the same token, a user can reset other guys' password. The behavior should be redesign.~~
 2. ~~the last modified time doesn't change~~
-3. user "isdeleted": do it next week
-4. payload for updating user profile isn't dynamic. And "email" cannot change currently. For example:
+3. ~~user "isdeleted"~~
+4. ~~payload for updating user profile isn't dynamic. And "email" cannot change currently. For example:~~
 ```
 {
    name: null, // if doesn't change, set it null
@@ -10,8 +10,8 @@
 }
 ```
 5. Profile-> "image" hasn't been check.
-6. Boundary check -> email, etc.
-7. Boundary check in createActivityContoller
+6. ~~Boundary check -> email, etc.~~
+7. ~~Boundary check in createActivityContoller~~
 8. error payload
 change from a to b
 ```
