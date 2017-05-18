@@ -23,3 +23,4 @@ change from a to b
 }
 ```
 7. Implement "endDate" function
+8. URL check: think further
