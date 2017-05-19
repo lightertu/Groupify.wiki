@@ -23,4 +23,5 @@ change from a to b
 }
 ```
 7. Implement "endDate" function
-8. URL check: think further
+8. ~~URL check: think further~~
+9. delete activity -> delete participants
