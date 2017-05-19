@@ -25,3 +25,9 @@ change from a to b
 7. Implement "endDate" function
 8. ~~URL check: think further~~
 9. delete activity -> delete participants
+10. broken json payload will return syntax err
+```
+// without the right curl brace
+{ "name" : "abc"
+
+```
