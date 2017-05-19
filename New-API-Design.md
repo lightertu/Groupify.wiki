@@ -45,11 +45,11 @@ POST   https://{server_addr}/api/activities/:activity_id/participants/regroup/:a
 POST   https://{server_addr}/api/activities/:activity_id/participants  # possible security issue
 ```
 
-##### :participant_id
+##### :participant_id         [change participant to participants]
 ```
-POST   https://{server_addr}/api/activities/:activity_id/participant/:participant_id
+POST   https://{server_addr}/api/activities/:activity_id/participants/:participant_id
 
-DELETE https://{server_addr}/api/activities/:activity_id/participant/:participant_id
+DELETE https://{server_addr}/api/activities/:activity_id/participants/:participant_id
 ```
 
 ## surveys
