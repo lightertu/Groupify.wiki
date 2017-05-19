@@ -52,6 +52,9 @@ POST   https://{server_addr}/api/activities/:activity_id/participants  # possibl
 PUT   https://{server_addr}/api/activities/:activity_id/participants/:participant_id
 
 DELETE https://{server_addr}/api/activities/:activity_id/participants/:participant_id
+
+// if you want change just the group number
+PUT   https://{server_addr}/api/activities/:activity_id/participants/:participant_id/groupNumber
 ```
 
 ## surveys
