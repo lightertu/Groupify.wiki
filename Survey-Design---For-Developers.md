@@ -7,13 +7,19 @@ This page will maintain information to help developers create their own features
 
 ## Survey Directory Structure
 |Survey
+
 |-components 
+
     The components directory has the SurveyView.js which renders 
     all the questions in the Redux store dynamically using QuestionView components.
+
 |---QuestionView
+
     This directory contains QuestionView.js which defines the QuestionView component.
     The QuestionView components dynamically the appropriate Question View based on the type of the question.
+
 |-----Questions
+
     This directory hosts the component to render specific questions based on their types.
     Each Question View is named [QuestionType]QuestionView.js.
     For example, a question with type "MultiInputTextField" will be rendered 
@@ -22,17 +28,27 @@ This page will maintain information to help developers create their own features
     Question Views also define the behavior of the question.
     All interactions with the store are done through the Redux Survey Methods
     which can be accessed through the props.
+
 |-containers
+
     The container directory contains the surveyContainer.js file which
     maps the Redux Survey Methods and questions to the Survey View
+
 |-modules
+
     The modules folder contains the actions and reducers of the Redux Store.
+
 |---actions
+
     Defines Survey Actions. Survey Actions are fired using the Survey Methods.
     The survey actions trigger reducers to change the state of the Redux store.
+
 |---reducer
+
     Defines Survey Reducers. Survey Reducers trigger the Action Handlers of the Redux Store.
+
 |-----actionsHandlers
+
     Defines Survey Action Handlers. The Handlers define the behavior of changes in the Redux Store.
 
 ## Implementing new questions
