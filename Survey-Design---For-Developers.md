@@ -1,3 +1,5 @@
+## *IMPORTANT: This page is temporary. More is to be added soon.
+
 # New Survey Design
 
 The new survey design is modular and abstract enough to allow for creating custom surveys and new questions easily.
