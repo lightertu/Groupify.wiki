@@ -60,16 +60,20 @@ PUT   https://{server_addr}/api/activities/:activity_id/participants/:participan
 ## surveys
 Get and Create Surveys of a user not implemented in MVP
 ```
+// get all the surveys with title, data create, 
 GET  https://{server_addr}/api/surveys
 
+//create
 POST https://{server_addr}/api/surveys
 ```
 
 ### :survey_id
 Get, Delete, and Update a particular survey
 ```
+// get one specific survey
 GET    https://{server_addr}/api/surveys/:survey_id
 
+// update one spec. survey
 PUT    https://{server_addr}/api/surveys/:survey_id
 
 DELETE https://{server_addr}/api/surveys/:survey_id
