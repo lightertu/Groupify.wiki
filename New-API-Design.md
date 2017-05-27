@@ -57,6 +57,12 @@ DELETE https://{server_addr}/api/activities/:activity_id/participants/:participa
 PUT   https://{server_addr}/api/activities/:activity_id/participants/:participant_id/groupNumber
 ```
 
+##### participants get the survey of one activity without authenticate
+```
+GET https://{server_addr}/api/participant/:activity_id/
+
+```
+
 ## surveys
 Get and Create Surveys of a user not implemented in MVP
 ```
@@ -89,12 +95,4 @@ Get and Update a User's profile [modified by Kai Huang in 5/12]
 GET https://{server_addr}/api/user/profile
 
 PUT https://{server_addr}/api/user/profile
-```
-
-
-Participants && Survey
-participants get the survey of one activity without authenticate
-```
-GET https://{server_addr}/api/participant/:activity_id/
-
 ```
