@@ -69,7 +69,7 @@ Get and Create Surveys of a user not implemented in MVP
 // get all the surveys with title, data create, 
 GET  https://{server_addr}/api/surveys
 
-//create
+//create˛
 POST https://{server_addr}/api/surveys
 ```
 
