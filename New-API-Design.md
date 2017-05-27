@@ -89,7 +89,7 @@ Get and Update a User's profile [modified by Kai Huang in 5/12]
 GET https://{server_addr}/api/user/profile
 
 PUT https://{server_addr}/api/user/profile
-
+```
 
 
 Participants && Survey
