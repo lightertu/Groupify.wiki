@@ -59,7 +59,7 @@ PUT   https://{server_addr}/api/activities/:activity_id/participants/:participan
 
 ##### participants get the survey of one activity without authenticate
 ```
-GET https://{server_addr}/api/participant/:activity_id/
+GET https://{server_addr}/api/activities/:activity_id/participants/survey
 
 ```
 
