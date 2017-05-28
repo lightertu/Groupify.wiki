@@ -36,7 +36,7 @@ PUT    https://{server_addr}/api/activities/:activity_id
 ```
 
 #### participants
-Get, Create, participants in an activity.
+Get, Create, participants in an activity. **Create participant don't need token**
 ```
 GET    https://{server_addr}/api/activity/:activity_id/participants
 
