@@ -37,9 +37,11 @@ PUT    https://{server_addr}/api/activities/:activity_id
 
 #### lock/unlock group for certain activity
 ```
-PUT https://{server_addr}/api/activities/:activity_id/lockedGroup/:groupNumber
+// post payload contain the group number to lock
+POST https://{server_addr}/api/activities/:activity_id/lockedGroup/
 
-PUT https://{server_addr}/api/activities/:activity_id/unlockedGroup/:groupNumber
+// no payload here, so the ":groupNumber" will represents the group you want to unlock
+Delete https://{server_addr}/api/activities/:activity_id/unlockedGroup/:groupNumber
 ```
 
 #### participants
