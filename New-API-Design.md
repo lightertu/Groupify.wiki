@@ -63,6 +63,13 @@ GET https://{server_addr}/api/activities/:activity_id/participants/survey
 
 ```
 
+#### lock/unlock participants by Id
+```
+PUT https://{server_addr}/api/activities/:activity_id/participants/lock
+
+PUT https://{server_addr}/api/activities/:activity_id/participants/unlock
+```
+
 ## surveys
 Get and Create Surveys of a user not implemented in MVP
 ```
