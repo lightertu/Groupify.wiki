@@ -35,6 +35,13 @@ DELETE https://{server_addr}/api/activities/:activity_id
 PUT    https://{server_addr}/api/activities/:activity_id
 ```
 
+#### lock/unlock group for certain activity
+```
+PUT https://{server_addr}/api/activities/:activity_id/lockedGroup/:groupNumber
+
+PUT https://{server_addr}/api/activities/:activity_id/unlockedGroup/:groupNumber
+```
+
 #### participants
 Get, Create, participants in an activity. **Create participant don't need token**
 ```
@@ -63,12 +70,6 @@ GET https://{server_addr}/api/activities/:activity_id/participants/survey
 
 ```
 
-#### lock/unlock participants by Id
-```
-PUT https://{server_addr}/api/activities/:activity_id/participants/lock
-
-PUT https://{server_addr}/api/activities/:activity_id/participants/unlock
-```
 
 ## surveys
 Get and Create Surveys of a user not implemented in MVP
