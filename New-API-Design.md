@@ -47,7 +47,7 @@ Delete https://{server_addr}/api/activities/:activity_id/unlockedGroup/:groupNum
 #### participants
 Get, Create, participants in an activity. **Create participant don't need token**
 ```
-GET    https://{server_addr}/api/activity/:activity_id/participants
+GET    https://{server_addr}/api/activities/:activity_id/participants
 
 // change POST to GET
 GET   https://{server_addr}/api/activities/:activity_id/participants/regroup/:algorithmName
