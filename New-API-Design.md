@@ -38,7 +38,7 @@ PUT    https://{server_addr}/api/activities/:activity_id
 #### send email to participants about their GroupNumber and their partners
 ```
 // No payload needed here
-POST   https://{server_addr}/api/activities/:activity_id/email
+POST   https://{server_addr}/api/activities/:activity_id/sendEmail
 ```
 
 #### lock/unlock group for certain activity
