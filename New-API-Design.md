@@ -47,7 +47,7 @@ POST   https://{server_addr}/api/activities/:activity_id/sendEmail
 POST https://{server_addr}/api/activities/:activity_id/lockedGroup/
 
 // no payload here, so the ":groupNumber" will represents the group you want to unlock
-Delete https://{server_addr}/api/activities/:activity_id/unlockedGroup/:groupNumber
+Delete https://{server_addr}/api/activities/:activity_id/lockedGroup/:groupNumber
 ```
 
 #### participants
